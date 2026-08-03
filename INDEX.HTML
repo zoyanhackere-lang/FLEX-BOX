@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox Layout</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#fff;
+    padding:18px;
+}
+
+.container{
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+}
+
+.row{
+    display:flex;
+    gap:40px;
+    align-items:stretch;
+}
+
+/* Box Style */
+
+.box{
+    background:#98d40f;
+    border:10px solid #000;
+    border-radius:6px;
+}
+
+/* Heights */
+
+.h1{height:200px;}
+.h2{height:200px;}
+.h3{height:200px;}
+.h4{height:200px;}
+
+/* Widths */
+
+.small{
+    flex:1;
+    min-width:120px;
+}
+
+.medium{
+    flex:2;
+}
+
+.large{
+    flex:5;
+}
+
+.xlarge{
+    flex:7;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Row 1 -->
+    <div class="row">
+        <div class="box h1 small"></div>
+        <div class="box h1 xlarge"></div>
+        <div class="box h1 small"></div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="row">
+        <div class="box h2 large"></div>
+        <div class="box h2 small"></div>
+        <div class="box h2 medium"></div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="row">
+        <div class="box h3 small"></div>
+        <div class="box h3 medium"></div>
+        <div class="box h3 xlarge"></div>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="row">
+        <div class="box h4 medium"></div>
+        <div class="box h4 small"></div>
+        <div class="box h4 medium"></div>
+        <div class="box h4 small"></div>
+        <div class="box h4 medium"></div>
+    </div>
+
+</div>
+
+</body>
+</html>
